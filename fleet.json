@@ -260,6 +260,16 @@
     "location": "shop"
   },
   {
+    "id": "nba-jam-09",
+    "name": "NBA Jam",
+    "type": "video",
+    "status": "ready",
+    "condition": "working",
+    "notes": "Upright LED NBA Jam, other games liscensed.  Cleaned, tested, working.",
+    "fmv_estimate": 300,
+    "location": "shop"
+  },
+  {
     "id": "buddy-mattys-unofficial-home-depot-arcade-01",
     "name": "Buddy Matty's Unofficial Home Depot Cabinet",
     "type": "video",
