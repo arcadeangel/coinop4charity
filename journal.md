@@ -1,5 +1,27 @@
 ## Coin-Op 4 Charity — Journal
 
+## 12.08.26 11:11 Transparency Updates, New Civic Safety Infrastructure Applications and More New Custom Builds
+
+To everyone who shows up for kids: the staff who check backgrounds twice, the directors who answer hard questions, and the partners who put safety over optics. Thank you. This work depends on you.
+
+### Public Ledger
+As standard transparency practice (not just because it's the cool thing to do), Coin-Op 4 Charity keeps a public ledger of its work on GitHub. We love ledgers, we were just working on a prototype for a check-in security application for a civic setting per the request of a city official and presented them with another ledger. It is fairly common in 2026, the ledger on our website is a public one that records dates, steps, receipts, and test results. Security reviews, outcomes, and any open items. The ledger is open for anyone to read. Partners, parents, and reviewers can check the record directly, at anytime.
+
+### Check-In Kiosk for Civic Safety
+A volunteer-built application for youth facilities. It underwent five rounds of structured security testing, including penetration tests and a red-team review, with findings documented and remediation tracked on a ledger, again one that is quite similar to that of our own ledger. Specific vulnerability details are withheld from the public record to avoid providing a roadmap for potential attackers. Summaries of findings and remediation status are published in the ledger; full technical reports are then readily available to verified partners and investigators upon request.
+
+### More Builds
+Several applications are in development. Each follows the same process: requirements, build, security testing, documented fixes, and a public record of every step. Platform components in progress: Raspberry Pi stations, phone-based or confidential non data storing check-in, high-score boards and game submissions, zero-backend hosting on Cloudflare.
+
+### Next Civic Safety Infrastructure Applications
+- Staff Verification Badge System
+- Incident Reporting Terminal
+- Public Safety Dashboard publishing aggregate anonymized facility metrics
+
+Happy holidays from everyone aboard Coin-Op 4 Charity. Looking forward to 2027, louder.
+
+[Public ledger](https://github.com/arcadeangel/coinop4charity)
+
 ## 11.06.26 20:50 Wrapping up 2026 with focus and gumption
 
 As November starts, we are looking at what Coin-Op 4 Charity can sustain, not just how far it can spread. The focus going into next year is trauma-affected kids: children in hospitals, teens in shelters, young people in foster care (and aging out of it), and kids reached through gang-prevention work. A restored arcade machine can give someone a place to play. A Raspberry Pi terminal can give them something to explore and build. As an organization, we want our time, equipment, and support concentrated where those opportunities matter most.
